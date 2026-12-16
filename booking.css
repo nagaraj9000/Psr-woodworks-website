@@ -1,0 +1,136 @@
+/* మొత్తం పేజీ సాధారణ సెట్టింగ్స్ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #FAF6F0; /* లేత క్రీమ్ బ్యాక్‌గ్రౌండ్ */
+  color: #2C1E16;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* 1. పైభాగం (Teak Wood Header) */
+.site-header {
+  background: linear-gradient(135deg, #4A2C18, #7A4928);
+  color: #FFFFFF;
+  padding: 22px 0;
+  text-align: center;
+  border-bottom: 4px solid #D4AF37; /* గోల్డ్ బోర్డర్ */
+}
+
+.back-link {
+  display: inline-block;
+  color: #F5DEB3;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.site-header h1 {
+  font-size: 24px;
+  letter-spacing: 1px;
+  color: #FFD700;
+}
+
+.tagline {
+  font-size: 13px;
+  color: #F3E5D8;
+  margin-top: 4px;
+}
+
+/* 2. బుకింగ్ ఫారమ్ కార్డ్ */
+.booking-card {
+  background: #FFFFFF;
+  margin: 24px 0;
+  padding: 24px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(74, 44, 24, 0.12);
+  border-top: 4px solid #8B5A2B;
+}
+
+.booking-card h2 {
+  font-size: 20px;
+  color: #4A2C18;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #66554A;
+  margin-bottom: 20px;
+}
+
+/* ఫారమ్ బాక్సులు & లేబుల్స్ */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #3B2314;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid #D5C4B3;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #FFFDFB;
+  color: #2C1E16;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #8B5A2B;
+  background-color: #FFFFFF;
+}
+
+/* WhatsApp బటన్ */
+.whatsapp-btn {
+  width: 100%;
+  background-color: #25D366;
+  color: #FFFFFF;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+  box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+  transition: background-color 0.2s;
+}
+
+.whatsapp-btn:hover {
+  background-color: #1EBE5D;
+}
+
+/* 3. కింది భాగం (Footer) */
+.site-footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 13px;
+  color: #7A6A5E;
+}
