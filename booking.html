@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Carpenter | PSR WOODWORKS – Vijayawada</title>
+  <meta name="description" content="Book expert carpenter services in Vijayawada from PSR WOODWORKS for teak main doors, pooja doors, wardrobes, modular kitchens, and wood repairs.">
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+  <!-- 1. Header Section -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="back-link">&larr; Back to Home</a>
+      <h1>PSR WOODWORKS</h1>
+      <p class="tagline">Custom Woodwork &amp; Carpenter Booking – Vijayawada</p>
+    </div>
+  </header>
+
+  <!-- 2. Main Booking Form Section -->
+  <main class="container">
+    <section class="booking-card">
+      <h2>Book a Carpenter Visit</h2>
+      <p class="subtitle">వివరాలు నింపండి. మేము మీకు కాల్ చేసి ధర మరియు తేదీ ఖరారు చేస్తాము.</p>
+
+      <form id="bookingForm">
+        <!-- Customer Name -->
+        <div class="form-group">
+          <label for="customerName">మీ పేరు (Full Name) *</label>
+          <input type="text" id="customerName" name="customerName" placeholder="ఉదా: రమేష్ కుమార్" required>
+        </div>
+
+        <!-- Phone Number -->
+        <div class="form-group">
+          <label for="customerPhone">ఫోన్ నంబర్ (Mobile Number) *</label>
+          <input type="tel" id="customerPhone" name="customerPhone" placeholder="10 అంకెల నంబర్ నమోదు చేయండి" pattern="[0-9]{10}" maxlength="10" required>
+        </div>
+
+        <!-- Select Work -->
+        <div class="form-group">
+          <label for="workType">కావాల్సిన పని (Select Work) *</label>
+          <select id="workType" name="workType" required>
+            <option value="">-- పనిని ఎంచుకోండి (Choose Service) --</option>
+            <option value="Teak Wood Main Door">టేకు మెయిన్ డోర్ (Teak Wood Main Door)</option>
+            <option value="Pooja Room Door">పూజ గది తలుపులు (Pooja Room Door)</option>
+            <option value="Wardrobes & Cupboards">వార్డ్‌రోబ్స్ &amp; కప్‌బోర్డ్స్ (Wardrobes &amp; Cupboards)</option>
+            <option value="Modular Kitchen">మాడ్యులర్ కిచెన్ (Modular Kitchen)</option>
+            <option value="TV Unit & Furniture">టీవీ యూనిట్ &amp; ఫర్నిచర్ (TV Unit &amp; Furniture)</option>
+            <option value="Door & Lock Fitting / Repair">డోర్ &amp; లాక్ ఫిట్టింగ్ / రిపేర్ (Fitting &amp; Repair)</option>
+            <option value="Wood Polishing">వుడ్ పాలిషింగ్ (Wood Polishing)</option>
+            <option value="Other Custom Woodwork">ఇతర చెక్క పని (Other Custom Woodwork)</option>
+          </select>
+        </div>
+
+        <!-- Area / Address -->
+        <div class="form-group">
+          <label for="customerAddress">ఏరియా / అడ్రస్ (Area / Address) *</label>
+          <input type="text" id="customerAddress" name="customerAddress" placeholder="ఉదా: బెంజ్ సర్కిల్, పోరంకి, విజయవాడ" required>
+        </div>
+
+        <!-- Additional Details -->
+        <div class="form-group">
+          <label for="workDetails">అదనపు వివరాలు (Additional Details - Optional)</label>
+          <textarea id="workDetails" name="workDetails" rows="3" placeholder="తలుపు సైజు లేదా పని వివరాలు ఉంటే ఇక్కడ రాయండి..."></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="whatsapp-btn">
+          WhatsApp ద్వారా బుక్ చేయండి (Send on WhatsApp)
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <!-- 3. Footer Section -->
+  <footer class="site-footer">
+    <p>&copy; 2026 PSR WOODWORKS, Vijayawada. No advance payment required.</p>
+  </footer>
+
+  <!-- 4. JavaScript Connection -->
+  <script src="booking.js"></script>
+</body>
+</html>
